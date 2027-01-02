@@ -18,20 +18,22 @@
 | 2026-12-30 | `articles/2026-12-30-multi-armed-bandits-explore-exploit.md` | 2026-12-30 10:28 PT | 新增 | H09 | 新建探索-利用控制：A/B vs Bandit 选型矩阵、UCB/Thompson/LinUCB 策略契约、非平稳折扣与探索地板、查诺夫边际价值止损、H03 代理奖励熔断 |
 | 2026-12-31 | `articles/2026-12-31-queueing-theory-littles-law-utilization-cliff.md` | 2026-12-31 10:30 PT | 新增 | H10 | 新建排队论与在制品/余量控制：利特尔法则 WIP 硬上限、金曼 VUT 方差与余量杠杆、快慢车道隔离队头阻塞、四态拥堵背压状态机、本地拐点标定（反一刀切 85% 红线） |
 | 2027-01-01 | `articles/2027-01-01-mechanism-design-auctions-two-sided-pricing.md` | 2027-01-01 10:28 PT | 新增 | H11 | 新建机制设计与激励相容资源分配：维克里二价与筛选菜单解耦胜负与代价、GSP 非诚实性规则陷阱、双边市场价格结构与单/多归属竞争瓶颈、生物市场非强制边界、反博弈四态审计状态机 |
+| 2027-01-02 | `articles/2027-01-02-conformal-prediction-uncertainty-quantification.md` | 2027-01-02 10:23 PT | 新增、补充边界 | H12、H05 | 新建保形预测与分布无关拒答门禁（分裂保形有限样本分位数、预测集大小三态路由、Mondrian 风险分群校准、WCP/ACI 漂移四态控制环、LLM 原子子声明保形剪枝）；在 H05 第 5 节补充点概率校准与分布无关拒答门禁的职责边界 |
 
 同批产出与同步更新：
-- `index.md`：五层架构总览、模块索引、模板选型、快速上手（2027-01-01 已同步纳入 H11）。
-- `templates/T01-single-agent-execution-loop.md`：装配 H01、H02、H05、H03，按需 H04、H06、H09、H10。
-- `templates/T02-multi-agent-orchestrator-gate.md`：装配 H08、H07、H01、H02、H03、H05，按需 H04、H06、H09、H10、H11。
-- `templates/T03-monitoring-research-agent.md`：装配 H02、H06、H04、H05、H03，按需 H01、H09、H11。
+- `index.md`：五层架构总览、模块索引、模板选型、快速上手（2027-01-02 已同步纳入 H12）。
+- `templates/T01-single-agent-execution-loop.md`：装配 H01、H02、H05、H03，按需 H04、H06、H09、H10、H12。
+- `templates/T02-multi-agent-orchestrator-gate.md`：装配 H08、H07、H01、H02、H03、H05，按需 H04、H06、H09、H10、H11、H12。
+- `templates/T03-monitoring-research-agent.md`：装配 H02、H06、H04、H05、H03，按需 H01、H09、H11、H12。
 - 2026-12-30 同步清理 H01–H08 中的本机路径前缀，保持公开仓库脱敏规范一致。
 
 ## 2. 学习日志读取情况
 
-- 最近读取时间：2027-01-01 PT。
+- 最近读取时间：2027-01-02 PT。
 - Day 9 增量：基于理论文章与课程串联关系完成 H09 提炼，未发现需要修订旧模块的额外实战案例。
 - Day 10 增量：基于排队论与推理队列文章完成 H10 提炼，同步纳入 `index.md`、T01 与 T02，未发现需要修订旧模块的额外实战案例。
 - Day 11 增量：基于机制设计、二价拍卖与双边市场定价文章完成 H11 提炼，同步纳入 `index.md`、T02 与 T03，未发现需要修订旧模块的额外实战案例。
+- Day 12 增量：基于保形预测与分布无关不确定性文章完成 H12 提炼，同步在 H05 第 5 节补充职责边界，并更新 `index.md`、T01、T02 与 T03。
 - 已吸收的内容：
   - 典型应用场景：0→1 AI 产品闭环、本地模型与云端 API 混合路由、数据与实验、增长评估、研究监测与多 Agent 协作。
   - 课程建立的跨文章串联：Day 2 承接 Day 1 定义好衰减；Day 3 指出代理被优化后失效；Day 4 建立在因果型古德哈特之上；Day 5 连接古德哈特与交叉熵；Day 6 承接校准预测；Day 7 从单主体扩展到多主体；Day 8 收拢自主与一致；Day 9 承接 Day 2/3/4/6 解决序贯决策中的探索-利用与边际止损。这些串联被写进 `index.md` 的分层说明和各模块的"关联模块"。
